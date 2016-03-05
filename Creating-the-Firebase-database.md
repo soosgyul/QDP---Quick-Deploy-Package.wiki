@@ -1,4 +1,4 @@
-When the QDP is installed for the first time, is it required to provide a Firebase link to enable the user to login to the admin interface.
+When the QDP is installed for the first time, is it required to provide a Firebase URL to enable the user to login to the admin interface.
 
 In the following it will be described, how to create a new Firebase database and create your first user.
 
