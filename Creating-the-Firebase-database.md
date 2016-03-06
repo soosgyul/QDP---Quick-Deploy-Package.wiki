@@ -2,7 +2,7 @@ When the QDP is installed for the first time, is it required to provide a Fireba
 
 In the following it will be described, how to create a new Firebase database and create your first user.
 
-1. Visit: https://www.firebase.com and login/signup.
+1. Visit: <https://www.firebase.com> and login/signup.
 2. Create a new app by starting to enter the app name. Before clicking the Create New App button, you may copy the URL of your app now. (the link is in the following format: https://your-app-name.firebaseio.com/
 3. When the app has been created, click on the Manage App button.
 4. On the dashboard, on the left side menubar click on the "Login & Auth" button.
